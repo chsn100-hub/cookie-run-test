@@ -1,0 +1,10 @@
+node_modules/
+dist/
+output/
+
+*.log
+*.err
+*.tmp
+
+.DS_Store
+Thumbs.db
